@@ -1,0 +1,23 @@
+# Core
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+scikit-learn==1.4.2
+xgboost==2.0.3
+
+# Visualizations
+plotly==5.22.0
+
+# Streamlit
+streamlit==1.35.0
+
+# Code quality
+python-dotenv==1.0.1
+
+# Testing
+pytest==8.2.1
+pytest-cov==5.0.0
+
+# Code quality
+black==24.4.2
+ruff==0.4.5
